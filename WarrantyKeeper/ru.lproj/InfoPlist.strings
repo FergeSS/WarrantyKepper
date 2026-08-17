@@ -1,0 +1,8 @@
+//
+//  InfoPlist.strings
+//  WarrantyKeeper
+//
+
+NSPhotoLibraryUsageDescription = "Приложению нужен доступ к вашей фотоплёнке для сохранения документов";
+NSPhotoLibraryAddUsageDescription = "Приложению нужен доступ к вашей фотоплёнке для сохранения документов";
+

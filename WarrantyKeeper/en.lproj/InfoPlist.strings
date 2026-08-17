@@ -1,0 +1,8 @@
+//
+//  InfoPlist.strings
+//  WarrantyKeeper
+//
+
+NSPhotoLibraryUsageDescription = "This app needs access to save documents to your photo library";
+NSPhotoLibraryAddUsageDescription = "This app needs access to save documents to your photo library";
+
